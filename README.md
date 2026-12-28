@@ -67,7 +67,8 @@ class DhruvSuthar extends Developer {
 ```
 
 ---
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnk4N3ljd3podXM4OXY4ejJreTA1bnF1YjltazY5NmgxMTI4bGc1cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iiJ870TcI3PZKxatzS/giphy.webp" alt="MasterHead" width="760" />
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnk4N3ljd3podXM4OXY4ejJreTA1bnF1YjltazY5NmgxMTI4bGc1cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iiJ870TcI3PZKxatzS/giphy.webp" alt="MasterHead" width="850" 
+  />
 
 ---
 
