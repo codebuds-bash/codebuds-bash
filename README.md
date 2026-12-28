@@ -8,21 +8,21 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:161B22,100:00FF9C&height=230&section=header&text=DHRUV%20SUTHAR&fontSize=72&fontColor=00FF9C&fontAlignY=36&desc=%3E%20full-stack%20developer%20%7C%20india&descSize=20&descColor=C9D1D9&descAlignY=58&animation=fadeIn" alt="Dhruv Suthar" />
+<img width="100%" src="./assets/header.svg" alt="Dhruv Suthar — Full-Stack Developer" />
 
 <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnk4N3ljd3podXM4OXY4ejJreTA1bnF1YjltazY5NmgxMTI4bGc1cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iiJ870TcI3PZKxatzS/giphy.webp" alt="MasterHead" width="760" />
 
 <br/><br/>
 
 <a href="https://github.com/codebuds-bash">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=800&color=00FF9C&center=true&vCenter=true&width=920&lines=%24+whoami+%E2%86%92+full-stack+developer;%24+build+websites%2C+apps+%26+automated+systems;%24+stack+--mern+--spring-boot+--next.js;%24+render+--three.js+--gsap+--parallax;%24+status%3A+open+to+projects+%26+collaborations" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=800&color=FFFFFF&center=true&vCenter=true&width=920&lines=%24+whoami+%E2%86%92+full-stack+developer;%24+build+websites%2C+apps+%26+automated+systems;%24+stack+--mern+--spring-boot+--next.js;%24+render+--three.js+--gsap+--parallax;%24+status%3A+open+to+projects+%26+collaborations" alt="Typing intro" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=codebuds-bash&label=PROFILE%20VIEWS&color=00FF9C&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/codebuds-bash?label=FOLLOWERS&style=for-the-badge&color=0D1117&labelColor=161B22&logo=github&logoColor=00FF9C" alt="GitHub followers" />
-<img src="https://img.shields.io/badge/STATUS-OPEN_TO_PROJECTS-00FF9C?style=for-the-badge&labelColor=161B22" alt="Open to projects" />
+<img src="https://komarev.com/ghpvc/?username=codebuds-bash&label=PROFILE%20VIEWS&color=FFFFFF&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/codebuds-bash?label=FOLLOWERS&style=for-the-badge&color=0D1117&labelColor=161B22&logo=github&logoColor=FFFFFF" alt="GitHub followers" />
+<img src="https://img.shields.io/badge/STATUS-OPEN_TO_PROJECTS-FFFFFF?style=for-the-badge&labelColor=161B22" alt="Open to projects" />
 <img src="https://img.shields.io/badge/BASED_IN-INDIA-C9D1D9?style=for-the-badge&labelColor=161B22" alt="Based in India" />
 
 </div>
@@ -154,21 +154,21 @@ FUN FACT: I don't just study concepts — I build with them
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=codebuds-bash&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=codebuds-bash&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9" alt="Top languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=codebuds-bash&show_icons=true&locale=en&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=codebuds-bash&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=codebuds-bash&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=codebuds-bash&theme=dark&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub streak" />
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=codebuds-bash&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true" alt="Contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=codebuds-bash&theme=github-dark&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true" alt="Contribution activity graph" />
 
 <br/>
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=codebuds-bash&theme=dracula&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=codebuds-bash&theme=gitdimmed&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
 </a>
 
 </div>
@@ -218,7 +218,7 @@ $ cd dhruv-suthar && npm run collaborate
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,55:161B22,100:0D1117&height=120&section=footer" alt="Footer" />
+---
 
 <div align="center">
   <sub><code>// EOF — thanks for scrolling. now go star something ⭐</code></sub>
