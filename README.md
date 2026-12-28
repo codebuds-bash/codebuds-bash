@@ -10,6 +10,10 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:161B22,100:00FF9C&height=230&section=header&text=DHRUV%20SUTHAR&fontSize=72&fontColor=00FF9C&fontAlignY=36&desc=%3E%20full-stack%20developer%20%7C%20india&descSize=20&descColor=C9D1D9&descAlignY=58&animation=fadeIn" alt="Dhruv Suthar" />
 
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnk4N3ljd3podXM4OXY4ejJreTA1bnF1YjltazY5NmgxMTI4bGc1cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iiJ870TcI3PZKxatzS/giphy.webp" alt="MasterHead" width="760" />
+
+<br/><br/>
+
 <a href="https://github.com/codebuds-bash">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=800&color=00FF9C&center=true&vCenter=true&width=920&lines=%24+whoami+%E2%86%92+full-stack+developer;%24+build+websites%2C+apps+%26+automated+systems;%24+stack+--mern+--spring-boot+--next.js;%24+render+--three.js+--gsap+--parallax;%24+status%3A+open+to+projects+%26+collaborations" alt="Typing intro" />
 </a>
@@ -27,6 +31,8 @@
 
 ## `$ whoami`
 
+<img align="right" alt="Coding" width="400" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmsxYWZ4a2xpNmx3MjZucndzNnJ3bDU4YTljeWVvYWN2dXFjOHJocSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/kjETcOXKdbYLS/giphy.webp" />
+
 ```bash
 dhruv@github:~$ whoami
 > Dhruv Suthar — Full-Stack Web Developer
@@ -39,7 +45,7 @@ dhruv@github:~$ cat mission.txt
 dhruv@github:~$ ls ~/builds
 websites/   applications/   automated-systems/   3d-experiences/
 
-dhruv@github:~$ ./run --for "cafés, gyms & local brands"
+dhruv@github:~$ ./run --mode "build-ship-repeat"
 [ OK ] turning ideas into working software...
 ```
 
@@ -84,10 +90,10 @@ class DhruvSuthar extends Developer {
       <p align="center"><code>Three.js</code> <code>GSAP ScrollTrigger</code> <code>Locomotive Scroll</code></p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center">⚙️ CLIENT SYSTEMS</h3>
+      <h3 align="center">⚙️ AUTOMATED SYSTEMS</h3>
       <p align="center">
-        Websites, applications and <b>automated systems</b> for cafés, gyms and
-        local brands — software that saves time, not just looks pretty.
+        Websites, applications and <b>automated systems</b> that save
+        time and kill boring manual work — not just pretty screens.
       </p>
       <p align="center"><code>MERN</code> <code>Next.js</code> <code>Automation</code></p>
     </td>
@@ -200,7 +206,7 @@ FUN FACT: I don't just study concepts — I build with them
 
 <br/><br/>
 
-**Got a café, a gym, a startup idea, or a Web3 project that needs building?**
+**Got a project, a startup idea, or a Web3 build that needs shipping?**
 
 ```bash
 $ git clone dhruv-suthar
