@@ -10,7 +10,7 @@
 
 <img width="100%" src="./assets/header.svg" alt="Dhruv Suthar — Full-Stack Developer" />
 
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnk4N3ljd3podXM4OXY4ejJreTA1bnF1YjltazY5NmgxMTI4bGc1cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iiJ870TcI3PZKxatzS/giphy.webp" alt="MasterHead" width="760" />
+
 
 <br/><br/>
 
@@ -67,38 +67,7 @@ class DhruvSuthar extends Developer {
 ```
 
 ---
-
-## `$ ls ./featured-builds`
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3 align="center">⬛ MONOCHROME</h3>
-      <p align="center">
-        Experimental black-and-white <b>3D streetwear homepage</b> for customised
-        T-shirts &amp; tote bags — interactive garment customiser, colourways,
-        printed graphics and front/back controls.
-      </p>
-      <p align="center"><code>Three.js</code> <code>GSAP</code> <code>GLTF</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">🌀 DEPTH</h3>
-      <p align="center">
-        <b>“DEPTH — is not flat.”</b> A parallax, scroll-driven 3D webpage built
-        to prove a browser tab can have gravity.
-      </p>
-      <p align="center"><code>Three.js</code> <code>GSAP ScrollTrigger</code> <code>Locomotive Scroll</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">⚙️ AUTOMATED SYSTEMS</h3>
-      <p align="center">
-        Websites, applications and <b>automated systems</b> that save
-        time and kill boring manual work — not just pretty screens.
-      </p>
-      <p align="center"><code>MERN</code> <code>Next.js</code> <code>Automation</code></p>
-    </td>
-  </tr>
-</table>
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnk4N3ljd3podXM4OXY4ejJreTA1bnF1YjltazY5NmgxMTI4bGc1cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iiJ870TcI3PZKxatzS/giphy.webp" alt="MasterHead" width="760" />
 
 ---
 
